@@ -108,10 +108,10 @@ bot/
 ### 1. Клоннирование репозитория
 
 ```bash
-git clone https://github.com
+git clone https://github.com/Ruth-coder001/Furniture-Store-Bot.git
 ```
 
-### 1. Создание виртуального окружения
+### 2. Создание виртуального окружения
 
 ```bash
 python -m venv venv
@@ -123,13 +123,13 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
-### 2. Установка зависимостей
+### 3. Установка зависимостей
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Настройка переменных окружения
+### 4. Настройка переменных окружения
 
 Скопируйте `.env.example` → `.env` и заполните значения:
 
@@ -145,7 +145,7 @@ MANAGER_USERNAME=your_manager_username
 | `ID_ADMIN`         | Telegram ID главного администратора                |
 | `MANAGER_USERNAME` | Username менеджера для связи с клиентами           |
 
-### 4. Инициализация базы данных
+### 5. Инициализация базы данных
 
 ```bash
 alembic upgrade head
